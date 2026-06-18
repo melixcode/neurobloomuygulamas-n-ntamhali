@@ -1,0 +1,24 @@
+.app-bg {
+    background: linear-gradient(135deg, #F5F3FF 0%, #EFF6FF 50%, #FDF2F8 100%);
+    background-attachment: fixed;
+}
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    -webkit-tap-highlight-color: transparent;
+}
+.animate-fade-in {
+    animation: fadeIn 0.35s cubic-bezier(0.4, 0, 0.2, 1) forwards;
+}
+@keyframes fadeIn {
+    from { opacity: 0; transform: translateY(6px); }
+    to { opacity: 1; transform: translateY(0); }
+}
+
+/* Robot sallanma efekti */
+.robot-container {
+    animation: floatRobot 4s ease-in-out infinite;
+}
+@keyframes floatRobot {
+    0%, 100% { transform: translateY(0px); }
+    50% { transform: translateY(-6px); }
+}
